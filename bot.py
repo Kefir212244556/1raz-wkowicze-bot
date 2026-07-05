@@ -5,7 +5,7 @@ from datetime import date
 import asyncio, json, os, re
 
 # ── Config ────────────────────────────────────────────────────────
-TOKEN        = os.environ.get("TOKEN", "TWOJ_TOKEN_TUTAJ")
+const TOKEN = Bun.env.DISCORD_TOKEN || "";
 OWNERS       = {"._kef1r_.", "an0rw"}
 CREATED_DATE = date.today().strftime("%d.%m.%Y")
 TICKET_CATEGORY_NAME = "🎫 Zamówienia"   # kategoria na tickety
